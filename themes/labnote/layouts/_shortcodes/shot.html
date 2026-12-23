@@ -1,0 +1,12 @@
+{{- /* 번호가 붙은 스크린샷. 안쪽에 한 줄씩 "가로%,세로% | 설명" */ -}}
+{{- $pins := slice }}
+{{- range split (trim .Inner "\n\r ") "\n" }}
+  {{- $line := trim . "\r\t " }}
+  {{- if $line }}
+    {{- $m := findRESubmatch `^([0-9.]+)\s*,\s*([0-9.]+)\s*\|\s*(.+)$` $line }}
+    {{- if $m }}{{ $g := index $m 0 }}{{ $pins = $pins | append (dict "x" (float (index $g 1)) "y" (float (index $g 2)) "text" (index $g 3)) }}
+    {{- else }}{{ errorf "%s: shot 안의 줄은 \"가로,세로 | 설명\" 형식이어야 합니다: %q" $.Position $line }}{{ end }}
+  {{- end }}
+{{- end }}
+{{- $caption := .Get "caption" | default "" }}
+{{- partial "shot.html" (dict "page" .Page "src" (.Get "src") "alt" (.Get "alt" | default ($caption | .Page.RenderString | plainify)) "caption" ($caption | .Page.RenderString) "pins" $pins) }}

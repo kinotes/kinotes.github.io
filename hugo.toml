@@ -1,7 +1,55 @@
-baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
-theme = 'ananke'
+baseURL = 'https://kinotes.github.io/'
+title = 'kinotes'
+theme = 'labnote'
+timeZone = 'Asia/Seoul'
+hasCJKLanguage = true
+defaultContentLanguage = 'ko'
+
+[params]
+  github = 'https://github.com/kinotes'
+
+[languages.ko]
+  label = '한국어'
+  locale = 'ko-KR'
+  weight = 1
+  [languages.ko.params]
+    description = '네트워크 랩을 직접 구성하고 화면으로 남기는 기록'
+  [[languages.ko.menus.main]]
+    name = '랩'
+    pageRef = '/labs'
+    weight = 10
+  [[languages.ko.menus.main]]
+    name = '태그'
+    pageRef = '/tags'
+    weight = 20
+
+[languages.en]
+  label = 'English'
+  locale = 'en-US'
+  weight = 2
+  [languages.en.params]
+    description = 'Network labs, built by hand and recorded in screenshots'
+  [[languages.en.menus.main]]
+    name = 'Labs'
+    pageRef = '/labs'
+    weight = 10
+  [[languages.en.menus.main]]
+    name = 'Tags'
+    pageRef = '/tags'
+    weight = 20
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+
+# 한 줄에 이미지만 있으면 번호가 붙는 그림으로 만듭니다. 테마에 꼭 필요한 설정입니다.
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+[markup.highlight]
+  noClasses = false
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
 
 [caches]
   [caches.images]
