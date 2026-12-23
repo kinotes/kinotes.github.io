@@ -2,7 +2,7 @@
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 date = '{{ .Date }}'
 draft = true
-description = 'One or two sentences on what this lab shows.'
+description = 'One or two sentences on what this post shows.'
 categories = []
 tags = []
 
@@ -10,7 +10,7 @@ tags = []
 goal = ''
 tools = []
 duration = ''
-# Image for the lab list. Left empty, the first image in the folder is used.
+# Image for the post list. Left empty, the first image in the folder is used.
 cover = ''
 +++
 

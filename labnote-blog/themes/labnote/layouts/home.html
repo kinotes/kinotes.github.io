@@ -3,7 +3,7 @@
 <div class="wrap cols">
   {{ partial "side.html" . }}
   <div class="list">
-  <h1 class="intro">{{ site.Params.description | default site.Title }}</h1>
+  <h1 class="skip">{{ site.Title }}</h1>
   {{ .Content }}
   {{ partial "list.html" (dict "pages" $p.Pages "lead" (eq $p.PageNumber 1)) }}
   {{ partial "pager.html" $p }}

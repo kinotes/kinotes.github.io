@@ -2,7 +2,7 @@
 title = '{{ replace .File.ContentBaseName "-" " " | title }}'
 date = '{{ .Date }}'
 draft = true
-description = '이 랩에서 확인한 것을 한두 문장으로 적습니다.'
+description = '이 글에서 확인한 것을 한두 문장으로 적습니다.'
 categories = []
 tags = []
 

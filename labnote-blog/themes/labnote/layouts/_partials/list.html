@@ -1,13 +1,13 @@
-{{- /* 랩 목록. 인자: pages, lead(첫 글을 크게) */ -}}
+{{- /* 글 목록. 인자: pages, lead(첫 글을 크게) */ -}}
 {{- $lead := .lead }}
-<div class="labs{{ if $lead }} has-lead{{ end }}">
+<div class="posts{{ if $lead }} has-lead{{ end }}">
   {{- range $i, $p := .pages }}
   {{- $big := and $lead (eq $i 0) }}
   <article>
     <a class="thumb" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
       {{- with partial "cover.html" . }}
       {{- partial "picture.html" (dict "res" . "alt" "" "widths" (slice 480 960 1440) "sizes" (cond $big "(min-width: 900px) 700px, 100vw" "(min-width: 900px) 370px, (min-width: 600px) 50vw, 100vw") "eager" (lt $i 3)) }}
-      {{- else }}{{ partial "wires.html" . }}{{ end -}}
+      {{- end -}}
     </a>
     <div>
       <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>

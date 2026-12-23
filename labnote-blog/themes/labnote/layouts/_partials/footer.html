@@ -1,5 +1,4 @@
 <footer class="foot">
-  {{ partial "wires.html" . }}
   <div class="wrap">
     <span>© {{ now.Year }} {{ site.Title }}</span>
     {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}

@@ -14,7 +14,7 @@
     })()
   </script>
   <link rel="stylesheet" href="{{ "fonts/pretendard.css" | relURL }}">
-  {{- $css := slice (resources.Get "css/main.css") (resources.Get "css/syntax.css") | resources.Concat "css/labnote.css" | minify | fingerprint }}
+  {{- $css := resources.Get "css/main.css" | minify | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
   {{- $js := resources.Get "js/main.js" | minify | fingerprint }}
   <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
