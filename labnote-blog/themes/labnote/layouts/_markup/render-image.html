@@ -1,6 +1,0 @@
-{{- if .IsBlock -}}
-{{ partial "shot.html" (dict "page" .PageInner "src" .Destination "alt" .PlainText "caption" (cond (ne .Title "") (.Title | .PageInner.RenderString) .Text)) }}
-{{- else -}}
-{{- $r := .PageInner.Resources.Get .Destination -}}
-<img src="{{ with $r }}{{ .RelPermalink }}{{ else }}{{ .Destination | safeURL }}{{ end }}" alt="{{ .PlainText }}" loading="lazy">
-{{- end -}}

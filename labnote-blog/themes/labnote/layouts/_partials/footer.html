@@ -1,7 +1,0 @@
-<footer class="foot">
-  <div class="wrap">
-    <span>© {{ now.Year }} {{ site.Title }}</span>
-    {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
-    {{- with site.Params.github }}<a href="{{ . }}">GitHub</a>{{ end }}
-  </div>
-</footer>

@@ -13,10 +13,9 @@ defaultContentLanguage = 'ko'
   locale = 'ko-KR'
   weight = 1
   [languages.ko.params]
-    description = '네트워크 랩을 직접 구성하고 화면으로 남기는 기록'
   [[languages.ko.menus.main]]
-    name = '랩'
-    pageRef = '/labs'
+    name = '글'
+    pageRef = '/posts'
     weight = 10
   [[languages.ko.menus.main]]
     name = '태그'
@@ -28,10 +27,9 @@ defaultContentLanguage = 'ko'
   locale = 'en-US'
   weight = 2
   [languages.en.params]
-    description = 'Network labs, built by hand and recorded in screenshots'
   [[languages.en.menus.main]]
-    name = 'Labs'
-    pageRef = '/labs'
+    name = 'Posts'
+    pageRef = '/posts'
     weight = 10
   [[languages.en.menus.main]]
     name = 'Tags'

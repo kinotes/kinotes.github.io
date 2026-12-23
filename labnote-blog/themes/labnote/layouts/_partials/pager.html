@@ -1,7 +1,0 @@
-{{- if gt .TotalPages 1 }}
-<nav class="pager">
-  {{ if .HasPrev }}<a class="btn" href="{{ .Prev.URL }}">{{ T "newerPage" }}</a>{{ end }}
-  <span>{{ .PageNumber }} / {{ .TotalPages }}</span>
-  {{ if .HasNext }}<a class="btn" href="{{ .Next.URL }}">{{ T "olderPage" }}</a>{{ end }}
-</nav>
-{{- end }}

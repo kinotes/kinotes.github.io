@@ -2,13 +2,13 @@
 
 스크린샷 중심의 네트워크 랩 노트를 위한 Hugo 테마입니다. Hugo 0.158 이상이 필요합니다.
 
-## 새 랩 쓰기
+## 새 글 쓰기
 
 ```
-hugo new content labs/ospf-basic
+hugo new content posts/ospf-basic
 ```
 
-`content/labs/ospf-basic/` 폴더에 `index.md`(한국어)와 `index.en.md`(영어)가 생깁니다. 스크린샷은 같은 폴더에 넣으면 두 언어가 함께 씁니다. 영어판을 쓰지 않을 때는 `index.en.md`를 지우세요.
+`content/posts/ospf-basic/` 폴더에 `index.md`(한국어)와 `index.en.md`(영어)가 생깁니다. 스크린샷은 같은 폴더에 넣으면 두 언어가 함께 씁니다. 영어판을 쓰지 않을 때는 `index.en.md`를 지우세요.
 
 `draft = true`인 글은 `hugo server -D`에서만 보입니다. 공개할 때 두 파일 모두 `false`로 바꿉니다.
 
@@ -56,7 +56,7 @@ categories = ['Routing']
 
 ## 바꾸기
 
-- 블로그 제목, 소개 문구, 메뉴: 블로그 폴더의 `hugo.toml`
+- 블로그 제목, 메뉴: 블로그 폴더의 `hugo.toml`
 - 색: `assets/css/main.css` 맨 위
 - 버튼과 라벨 문구: `i18n/ko.toml`, `i18n/en.toml`
 
