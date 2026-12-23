@@ -1,8 +1,8 @@
 +++
 title = 'Test'
 date = '2026-12-23T16:26:25+09:00'
-draft = false
-description = '이 글에서 확인한 것을 한두 문장으로 적습니다.'
+draft = true
+description = '디스크립션..'
 categories = ['test']
 tags = []
 
