@@ -1,0 +1,4 @@
+name = "Labnote"
+license = "OFL-1.1 (fonts)"
+description = "스크린샷 중심의 네트워크 랩 노트 테마 (한국어/영어, 다크/일반 모드)"
+min_version = "0.158.0"

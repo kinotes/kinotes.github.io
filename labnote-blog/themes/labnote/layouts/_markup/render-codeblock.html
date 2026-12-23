@@ -1,0 +1,4 @@
+<div class="code">
+  <div class="bar"><span>{{ .Attributes.title | default .Type }}</span><button type="button" class="copy" data-done="{{ T "copied" }}">{{ T "copy" }}</button></div>
+  {{ highlight .Inner (.Type | default "text") .Options }}
+</div>

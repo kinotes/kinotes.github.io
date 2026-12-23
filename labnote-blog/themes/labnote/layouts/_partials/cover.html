@@ -1,0 +1,5 @@
+{{- /* 대표 이미지: params.cover, 없으면 글 폴더의 첫 이미지 */ -}}
+{{- $r := false }}
+{{- with .Params.cover }}{{ $r = $.Resources.Get . }}{{ if not $r }}{{ warnf "%s: cover 이미지 %q 를 찾을 수 없습니다" $.File.Path . }}{{ end }}{{ end }}
+{{- if not $r }}{{ with .Resources.ByType "image" }}{{ $r = index . 0 }}{{ end }}{{ end }}
+{{- return $r }}

@@ -1,0 +1,8 @@
+{{- if eq .Type "alert" -}}
+<aside class="note {{ .AlertType }}">
+  <strong>{{ with .AlertTitle }}{{ . }}{{ else }}{{ T .AlertType | default (title .AlertType) }}{{ end }}</strong>
+  {{ .Text }}
+</aside>
+{{- else -}}
+<blockquote>{{ .Text }}</blockquote>
+{{- end -}}
