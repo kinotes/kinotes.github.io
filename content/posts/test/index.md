@@ -2,9 +2,8 @@
 title = 'Test'
 date = '2026-12-23T16:26:25+09:00'
 draft = false
-description = '디스크립션..'
 categories = ['test']
-tags = []
+tags = ['test', 'test2']
 
 [params]
 goal = ''

@@ -157,3 +157,4 @@ th { font-size: 15px; border-bottom: 2px solid var(--ink) }
 }
 @media print { .top, .foot, .side, .copy, .around { display: none } }
 .skip + .posts { margin-top: clamp(24px, 4vw, 48px) }
+.row time { margin-left: auto }
